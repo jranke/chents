@@ -57,7 +57,6 @@ at <pesticidecompendium.bcpc.org>}
   <li><span class="pkg-link" data-pkg="chents" data-topic="chent" data-id="add_soil_sorption"><a href='../../chents/html/chent.html#method-chent-add_soil_sorption'><code>chent$add_soil_sorption()</code></a></span></li>
   <li><span class="pkg-link" data-pkg="chents" data-topic="chent" data-id="add_transformation"><a href='../../chents/html/chent.html#method-chent-add_transformation'><code>chent$add_transformation()</code></a></span></li>
   <li><span class="pkg-link" data-pkg="chents" data-topic="chent" data-id="emf"><a href='../../chents/html/chent.html#method-chent-emf'><code>chent$emf()</code></a></span></li>
-  <li><span class="pkg-link" data-pkg="chents" data-topic="chent" data-id="get_chyaml"><a href='../../chents/html/chent.html#method-chent-get_chyaml'><code>chent$get_chyaml()</code></a></span></li>
   <li><span class="pkg-link" data-pkg="chents" data-topic="chent" data-id="get_pubchem"><a href='../../chents/html/chent.html#method-chent-get_pubchem'><code>chent$get_pubchem()</code></a></span></li>
   <li><span class="pkg-link" data-pkg="chents" data-topic="chent" data-id="get_rdkit"><a href='../../chents/html/chent.html#method-chent-get_rdkit'><code>chent$get_rdkit()</code></a></span></li>
   <li><span class="pkg-link" data-pkg="chents" data-topic="chent" data-id="pdf"><a href='../../chents/html/chent.html#method-chent-pdf'><code>chent$pdf()</code></a></span></li>
@@ -103,7 +102,8 @@ that is used to query pubchem}
 information from a local rdkit installation via python
 and the reticulate package?}
       \item{\code{template}}{An optional SMILES code to be used as template for RDKit}
-      \item{\code{chyaml}}{Should we look for a identifier.yaml file in the working}
+      \item{\code{chyaml}}{Should we look for a identifier.yaml file in the working.
+Not supported any more since version 0.5.1}
     }
     \if{html}{\out{</div>}}
   }

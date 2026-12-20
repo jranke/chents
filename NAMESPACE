@@ -9,12 +9,17 @@ export(draw_svg.chent)
 export(pai)
 export(ppp)
 importFrom(R6,R6Class)
-importFrom(grImport,PostScriptTrace)
-importFrom(grImport,grid.picture)
-importFrom(grImport,readPicture)
+importFrom(grImport,
+  PostScriptTrace,
+  grid.picture,
+  readPicture
+)
 importFrom(rsvg,rsvg_ps)
-importFrom(utils,URLencode)
-importFrom(utils,head)
-importFrom(webchem,cid_compinfo)
-importFrom(webchem,get_cid)
-importFrom(yaml,yaml.load_file)
+importFrom(utils,
+  URLencode,
+  head
+)
+importFrom(webchem,
+  cid_compinfo,
+  get_cid
+)

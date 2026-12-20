@@ -59,8 +59,6 @@ List of information retrieved from PubChem}
 
     \item{\code{PUF}}{Plant uptake factor}
 
-    \item{\code{chyaml}}{List of information obtained from a YAML file}
-
     \item{\code{TPs}}{List of transformation products as chent objects}
 
     \item{\code{transformations}}{Data frame of observed transformations}
@@ -80,7 +78,6 @@ List of information retrieved from PubChem}
     \item \href{#method-chent-try_pubchem}{\code{chent$try_pubchem()}}
     \item \href{#method-chent-get_pubchem}{\code{chent$get_pubchem()}}
     \item \href{#method-chent-get_rdkit}{\code{chent$get_rdkit()}}
-    \item \href{#method-chent-get_chyaml}{\code{chent$get_chyaml()}}
     \item \href{#method-chent-add_p0}{\code{chent$add_p0()}}
     \item \href{#method-chent-add_cwsat}{\code{chent$add_cwsat()}}
     \item \href{#method-chent-add_PUF}{\code{chent$add_PUF()}}
@@ -129,7 +126,7 @@ information from a local rdkit installation via python
 and the reticulate package?}
       \item{\code{template}}{An optional SMILES code to be used as template for RDKit}
       \item{\code{chyaml}}{Should we look for a identifier.yaml file in the working
-directory?}
+directory? Not supported any more since version 0.5.1}
     }
     \if{html}{\out{</div>}}
   }
@@ -188,31 +185,6 @@ directory?}
     \if{html}{\out{<div class="arguments">}}
     \describe{
       \item{\code{template}}{An optional SMILES code to be used as template for RDKit}
-    }
-    \if{html}{\out{</div>}}
-  }
-}
-
-\if{html}{\out{<hr>}}
-\if{html}{\out{<a id="method-chent-get_chyaml"></a>}}
-\if{latex}{\out{\hypertarget{method-chent-get_chyaml}{}}}
-\subsection{\code{chent$get_chyaml()}}{
-  Obtain information from a YAML file
-  \subsection{Usage}{
-    \if{html}{\out{<div class="r">}}
-    \preformatted{chent$get_chyaml(
-  repo = c("wd", "local", "web"),
-  chyaml = paste0(URLencode(self$identifier), ".yaml")
-)}
-    \if{html}{\out{</div>}}
-  }
-  \subsection{Arguments}{
-    \if{html}{\out{<div class="arguments">}}
-    \describe{
-      \item{\code{repo}}{Should the file be looked for in the current working
-directory, a local git repository under \verb{~/git/chyaml}, or from
-the web (not implemented).}
-      \item{\code{chyaml}}{The filename to be looked for}
     }
     \if{html}{\out{</div>}}
   }

@@ -7,18 +7,21 @@ The following object is masked from ‘package:devtools’:
 
     test_file
 
+Registered S3 method overwritten by 'hoardr':
+  method           from
+  print.cache_info httr
 ✔ | F W  S  OK | Context
 
 ⠏ |          0 | chent                                                          
 ⠸ |          4 | chent                                                          
-⠧ |          8 | chent                                                          
-✔ |          9 | chent [6.9s]
+⠇ |          9 | chent                                                          
+✔ |          9 | chent [4.1s]
 
 ⠏ |          0 | pai                                                            
 ⠋ |          1 | pai                                                            
-✔ |          9 | pai [7.8s]
+✔ |          9 | pai [5.9s]
 
 ══ Results ═════════════════════════════════════════════════════════════════════
-Duration: 14.7 s
+Duration: 10.0 s
 
 [ FAIL 0 | WARN 0 | SKIP 0 | PASS 18 ]

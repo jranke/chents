@@ -1,5 +1,5 @@
 test_that("We can initialise an object and add information", {
-  oct <- chent$new("1-octanol", smiles = "CCCCCCCCO", rdkit = FALSE, pubchem = FALSE, chyaml = FALSE)
+  oct <- chent$new("1-octanol", smiles = "CCCCCCCCO", rdkit = FALSE, pubchem = FALSE)
   expect_equal(oct$identifier, c(X1.octanol = "1-octanol")) # The name of the identifier is generated using make.names()
   expect_equal(oct$inchikey, structure(NA, source = "user"))
   expect_equal(oct$smiles, c(user = "CCCCCCCCO"))

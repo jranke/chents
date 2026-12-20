@@ -10,7 +10,6 @@
 #' @importFrom utils URLencode
 #' @importFrom webchem get_cid cid_compinfo
 #' @importFrom grImport PostScriptTrace readPicture
-#' @importFrom yaml yaml.load_file
 #' @importFrom rsvg rsvg_ps
 #' @param identifier Identifier to be stored in the object
 #' @param smiles Optional user provided SMILES code
@@ -24,7 +23,7 @@
 #' and the reticulate package?
 #' @param template An optional SMILES code to be used as template for RDKit
 #' @param chyaml Should we look for a identifier.yaml file in the working
-#' directory?
+#' directory? Not supported any more since version 0.5.1
 #' @param T Temperature
 #' @param pH pH value
 #' @param source An acronym specifying the source of the information
@@ -100,9 +99,6 @@ chent <- R6Class("chent",
     #' @field PUF Plant uptake factor
     PUF = NULL,
 
-    #' @field chyaml List of information obtained from a YAML file
-    chyaml = NULL,
-
     #' @description
     #' Creates a new instance of this [R6][R6::R6Class] class.
     initialize = function(identifier, smiles = NULL, inchikey = NULL,
@@ -134,7 +130,7 @@ chent <- R6Class("chent",
       }
 
       if (chyaml) {
-        self$get_chyaml()
+        warning("Reading in 'chyaml' files is not supported any more.")
       }
 
       # Define main identifiers as NA if still not available
@@ -272,43 +268,6 @@ chent <- R6Class("chent",
       unlink(paste0("capture", basename(psfile)))
       self$Picture <- readPicture(xmlfile)
       unlink(c(xmlfile, psfile, svgfile))
-    },
-
-    #' @description
-    #' Obtain information from a YAML file
-    #' @param repo Should the file be looked for in the current working
-    #' directory, a local git repository under `~/git/chyaml`, or from
-    #' the web (not implemented).
-    #' @param chyaml The filename to be looked for
-    get_chyaml = function(repo = c("wd", "local", "web"),
-      chyaml = paste0(URLencode(self$identifier), ".yaml"))
-    {
-      repo = match.arg(repo)
-      paths = c(
-        wd = ".",
-        local = file.path("~", "git/chyaml"))
-
-      chyaml_handlers = list(
-        expr = function(x) NULL, # To avoid security risks from reading chyaml files
-        dataframe = function(x)
-          eval(parse(text = paste0("data.frame(", x, ", stringsAsFactors = FALSE)"))))
-
-      if (repo %in% c("wd", "local")) {
-        path = paths[repo]
-        full = file.path(path, chyaml)
-        if (!file.exists(full)) {
-          message("Did not find chyaml file ", full)
-        } else {
-          if (is(try(self$chyaml <- yaml.load_file(chyaml, handlers = chyaml_handlers)),
-                 "try-error")) {
-            message("Could not load ", full)
-          } else {
-            message("Loaded ", full)
-          }
-        }
-      } else {
-        message("web repositories not implemented")
-      }
     },
 
     #' @description
@@ -694,7 +653,8 @@ pai <- R6Class("pai",
     #' information from a local rdkit installation via python
     #' and the reticulate package?
     #' @param template An optional SMILES code to be used as template for RDKit
-    #' @param chyaml Should we look for a identifier.yaml file in the working
+    #' @param chyaml Should we look for a identifier.yaml file in the working.
+    #' Not supported any more since version 0.5.1
     initialize = function(iso, identifier = iso,
       smiles = NULL, inchikey = NULL, bcpc = TRUE,
       pubchem = TRUE, pubchem_from = 'auto',

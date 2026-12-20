@@ -13,5 +13,5 @@
       PubChem synonyms (up to 10):
        [1] "1-octanol"        "Octan-1-ol"       "111-87-5"         "N-octanol"       
        [5] "Octyl alcohol"    "caprylic alcohol" "n-Octyl alcohol"  "Heptyl carbinol" 
-       [9] "1-Hydroxyoctane"  "Octilin"         
+       [9] "1-Hydroxyoctane"  "Alcohol C-8"     
 

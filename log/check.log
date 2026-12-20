@@ -1,16 +1,16 @@
 * using log directory ‘/home/jranke/git/chents/chents.Rcheck’
-* using R version 4.6.0 (2026-04-24)
+* using R version 4.6.2 (2026-10-29)
 * using platform: x86_64-pc-linux-gnu
 * R was compiled by
     x86_64-linux-gnu-gcc (Debian 14.2.0-19) 14.2.0
     GNU Fortran (Debian 14.2.0-19) 14.2.0
 * running under: Debian GNU/Linux 13 (trixie)
 * using session charset: UTF-8
-* current time: 2026-07-03 08:52:27 UTC
+* current time: 2026-12-20 21:39:21 UTC
 * using options ‘--no-tests --as-cran’
 * checking for file ‘chents/DESCRIPTION’ ... OK
 * checking extension type ... Package
-* this is package ‘chents’ version ‘0.4.2’
+* this is package ‘chents’ version ‘0.5.1’
 * package encoding: UTF-8
 * checking CRAN incoming feasibility ... OK
 * checking package namespace information ... OK

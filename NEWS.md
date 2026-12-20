@@ -1,3 +1,7 @@
+## version 0.5.1
+
+- Remove support for reading chyaml files, as they were never well-defined, the functionality is likely not used, it is unmaintained and could even be exploited under certain circumstances (thanks for @kta1kri) for pointing this out. Setting `chyaml = TRUE` when generating a `chents` object now gives a warning.
+
 ## version 0.4.1
 
 - Improve print method for `pai` objects
